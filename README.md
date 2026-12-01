@@ -13,7 +13,7 @@ The assessment is based on a restaurant chain with 15 outlets implementing Self-
 
 ## Contents
 
-- [`Assessment-Responses.pdf`](Assessment-Responses.pdf) – Complete answers to all 10 assessment questions.
+- [`Assessment-Responses.pdf`](Assessment-Responses-Pradhakshini-P.pdf) – Complete answers to all 10 assessment questions.
 
 ## Topics Covered
 
